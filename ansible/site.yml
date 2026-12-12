@@ -118,6 +118,16 @@
       when: instant_markdown_check.rc != 0
       become: true
 
+    - name: Install bun runtime via official installer
+      ansible.builtin.shell:
+        cmd: curl -fsSL https://bun.com/install | bash
+        executable: /bin/bash
+        creates: "{{ user_home }}/.bun/bin/bun"
+      environment:
+        BUN_INSTALL: "{{ user_home }}/.bun"
+        PROFILE: "/dev/null"
+      become: false
+
     # --------------------------------------------------------------------------------
     # 2. USER ENV & DIR STRUCT
     # --------------------------------------------------------------------------------
