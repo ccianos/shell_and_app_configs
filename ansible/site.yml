@@ -18,6 +18,7 @@
       - tmux
       - git
       - curl
+      - unzip
       - bash-completion
       - fortune-mod
       - fortunes
