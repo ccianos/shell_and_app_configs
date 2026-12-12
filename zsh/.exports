@@ -27,6 +27,13 @@ export PATH="$PATH:/Users/ccianos/.nimble/bin"
 # Node
 export PATH="/usr/local/Cellar/node/23.7.0/bin:$PATH"
 
+# Bun completions
+[ -s "/home/ccianos/.bun/_bun" ] && source "/home/ccianos/.bun/_bun"
+
+# Bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
 # openssl is keg-only, which means it was not symlinked into /usr/local,
 # because Apple has deprecated use of OpenSSL in favor of its own TLS and crypto libraries.
 # See brew info openssl.
